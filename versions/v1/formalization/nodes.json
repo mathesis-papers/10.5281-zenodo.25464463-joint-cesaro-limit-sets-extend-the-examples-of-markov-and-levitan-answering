@@ -1,0 +1,238 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:akhmet-tilessov-alpha-unpredictable-average:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "3e07da9880dbcc78c87ef5633301ce58db9f8b7e",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/3e07da9880dbcc78c87ef5633301ce58db9f8b7e/D5/S1/Dynamics/Recurrence/AlphaUnpredictableAverageRefutation.lean"
+      },
+      "lineage": "collected:akhmet-tilessov-alpha-unpredictable-average:s1",
+      "macros": {
+        "\\R": "\\mathbb R"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "akhmet-tilessov-alpha-unpredictable-average",
+      "scope": "in_scope",
+      "statement": "For continuous $f\\colon\\R\\to[0,1]$, the possible sets $K_f$ are exactly\nthe nonempty compact connected subsets\nof $[0,1]^2$. Each occurs for an alpha-unpredictable $C^\\infty$ function\n$f\\colon\\R\\to[0,1]$ with every derivative bounded and with arbitrarily long\npositive-time plateaux at both $0$ and $1$. The functions can all be\nchosen in one common translation hull, each generating that hull. For\na set on the diagonal we can choose $f$ even.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Joint Cesàro limit sets extend the examples of Markov and Levitan answering Akhmet and Tilessov's averaging question",
+      "toolchain": null,
+      "version": 1,
+      "work": "akhmet-tilessov-alpha-unpredictable-average"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:akhmet-tilessov-alpha-unpredictable-average:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "3e07da9880dbcc78c87ef5633301ce58db9f8b7e",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/3e07da9880dbcc78c87ef5633301ce58db9f8b7e/D5/S1/Dynamics/Recurrence/AlphaUnpredictableAverageRefutation.lean"
+      },
+      "lineage": "collected:akhmet-tilessov-alpha-unpredictable-average:s2",
+      "macros": {
+        "\\R": "\\mathbb R"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "akhmet-tilessov-alpha-unpredictable-average",
+      "scope": "in_scope",
+      "statement": "For the examples of Theorem~\\ref{main}, the possible joint limit sets of\n$(A_f,S_f)$ are exactly the nonempty compact connected subsets of\n\\[\n P=\\{(u,w):0\\le u\\le1,\\quad u/2\\le w\\le (u+1)/2\\}.\n\\]\nEither average can converge while the other diverges. For every\n$0\\le a\\le b\\le1$ an even example has $A_f=S_f$ with limit set $[a,b]$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Joint Cesàro limit sets extend the examples of Markov and Levitan answering Akhmet and Tilessov's averaging question",
+      "toolchain": null,
+      "version": 1,
+      "work": "akhmet-tilessov-alpha-unpredictable-average"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:akhmet-tilessov-alpha-unpredictable-average:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "3e07da9880dbcc78c87ef5633301ce58db9f8b7e",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/3e07da9880dbcc78c87ef5633301ce58db9f8b7e/D5/S1/Dynamics/Recurrence/AlphaUnpredictableAverageRefutation.lean"
+      },
+      "lineage": "collected:akhmet-tilessov-alpha-unpredictable-average:s3",
+      "macros": {
+        "\\R": "\\mathbb R"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "akhmet-tilessov-alpha-unpredictable-average",
+      "scope": "in_scope",
+      "statement": "Let $f\\colon\\R\\to\\R$ be continuous and $t_0,c\\in\\R$. If\n$\\int_{t_0}^t f(u)\\,du=ct+g(t)$ for every $t\\in\\R$ with $g$ bounded, then both\nmeans equal $c$. For every $c\\in[0,1]$ the converse fails even for smooth\neven alpha-unpredictable functions taking values in $[0,1]$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Joint Cesàro limit sets extend the examples of Markov and Levitan answering Akhmet and Tilessov's averaging question",
+      "toolchain": null,
+      "version": 1,
+      "work": "akhmet-tilessov-alpha-unpredictable-average"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:akhmet-tilessov-alpha-unpredictable-average:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "3e07da9880dbcc78c87ef5633301ce58db9f8b7e",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/3e07da9880dbcc78c87ef5633301ce58db9f8b7e/D5/S1/Dynamics/Recurrence/AlphaUnpredictableAverageRefutation.lean"
+      },
+      "lineage": "collected:akhmet-tilessov-alpha-unpredictable-average:s4",
+      "macros": {
+        "\\R": "\\mathbb R"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "akhmet-tilessov-alpha-unpredictable-average",
+      "scope": "in_scope",
+      "statement": "Let $(\\psi_i)_{i\\in\\mathbb Z}$ be a nonzero sequence in $[0,1]$ with\n$\\psi_{i+\\zeta_n}\\to\\psi_i$ for each $i$ along integers $\\zeta_n\\to+\\infty$.\nPut $\\Omega(t)=\\psi_i$ for $i\\le t<i+1$. Then for\n\\[\n \\Theta(t)=\\int_{-\\infty}^t e^{-2(t-u)}\\Omega(u)\\,du\n \\qquad\\text{we have}\\qquad \\int_0^T\\Theta(t)\\,dt\\longrightarrow+\\infty .\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Joint Cesàro limit sets extend the examples of Markov and Levitan answering Akhmet and Tilessov's averaging question",
+      "toolchain": null,
+      "version": 1,
+      "work": "akhmet-tilessov-alpha-unpredictable-average"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:akhmet-tilessov-alpha-unpredictable-average:1:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "3e07da9880dbcc78c87ef5633301ce58db9f8b7e",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/3e07da9880dbcc78c87ef5633301ce58db9f8b7e/D5/S1/Dynamics/Recurrence/AlphaUnpredictableAverageRefutation.lean"
+      },
+      "lineage": "collected:akhmet-tilessov-alpha-unpredictable-average:s5",
+      "macros": {
+        "\\R": "\\mathbb R"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "akhmet-tilessov-alpha-unpredictable-average",
+      "scope": "in_scope",
+      "statement": "For every function constructed in Theorem~\\ref{main} and every integer\n$r\\ge1$, $f^{(r)}$ is alpha unpredictable, with the same return shifts\nas $f$ and a bounded primitive $f^{(r-1)}$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Joint Cesàro limit sets extend the examples of Markov and Levitan answering Akhmet and Tilessov's averaging question",
+      "toolchain": null,
+      "version": 1,
+      "work": "akhmet-tilessov-alpha-unpredictable-average"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:akhmet-tilessov-alpha-unpredictable-average:1:s6",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "3e07da9880dbcc78c87ef5633301ce58db9f8b7e",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/3e07da9880dbcc78c87ef5633301ce58db9f8b7e/D5/S1/Dynamics/Recurrence/AlphaUnpredictableAverageRefutation.lean"
+      },
+      "lineage": "collected:akhmet-tilessov-alpha-unpredictable-average:s6",
+      "macros": {
+        "\\R": "\\mathbb R"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "akhmet-tilessov-alpha-unpredictable-average",
+      "scope": "in_scope",
+      "statement": "For each real $\\lambda\\ne0$ there is a smooth even alpha-unpredictable\n$h\\colon\\R\\to[-1,1]$ with a bounded primitive for which the limit set of\n$C_\\lambda(h,T)$ is $[0,1/2]$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Joint Cesàro limit sets extend the examples of Markov and Levitan answering Akhmet and Tilessov's averaging question",
+      "toolchain": null,
+      "version": 1,
+      "work": "akhmet-tilessov-alpha-unpredictable-average"
+    }
+  ]
+}

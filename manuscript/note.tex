@@ -1,0 +1,467 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Joint Cesàro limit sets extend the examples of Markov and Levitan answering Akhmet and Tilessov's averaging question},
+ pdfauthor={Haobo Ma and Wenlin Zhang},pdfsubject={Recurrence and Cesaro averages. CC BY 4.0}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\R}{\mathbb R}
+\title{Joint Cesàro limit sets extend the examples of Markov
+and Levitan answering Akhmet and Tilessov's averaging question}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+The 1947 constructions of Markov \cite[Ch.~V, \S9, pp.~435--440]{NS}
+and Levitan \cite[Ch.~I, \S2, pp.~179--181]{L}, and Keller's 2021
+Toeplitz example \cite[Theorem~1(i), (iii)(a)]{K}, answer Akhmet and
+Tilessov's open question \cite[\S3, Remark~1, p.~7]{AT} negatively
+for both forward and symmetric averages.
+We show how the same shifts give local returns and later separation.
+By smoothing binary sequences with prescribed frequencies, we construct
+smooth alpha-unpredictable functions with values in $[0,1]$ that
+realize every nonempty compact connected subset
+of the unit square as the joint limit set of the forward and backward
+averages. All these examples have the same closure under translation.
+Even when both averages converge to the same number, the primitive
+can have unbounded deviation from its linear term.
+\end{abstract}
+
+\section{Which averages can occur?}
+Akhmet and Tilessov write in \cite[Remark~1]{AT},
+\textquotedblleft Nevertheless, whether every alpha unpredictable function
+possesses an average is still an open question.\textquotedblright{}
+They leave the convention unspecified. Earlier recurrent examples already
+give counterexamples for both ordinary means. Exact returns on bounded
+intervals leave the long-term proportions of zeros and ones free.
+In fact, within a single translation hull the joint limit set of the two
+one-sided averages can be any continuum in the unit square.
+
+For continuous $f\colon\R\to\R$ and $T>0$ consider the averages
+\[
+ A_f(T)=\frac1T\int_0^T f(t)\,dt,\qquad
+ B_f(T)=\frac1T\int_{-T}^0 f(t)\,dt,\qquad
+ S_f(T)=\frac{A_f(T)+B_f(T)}2 .
+\]
+The one-sided and symmetric means are the limits of $A_f$ and $S_f$ as
+$T\to\infty$. Write $K_f$ for the set of subsequential limits of
+$(A_f(T),B_f(T))$ as $T\to\infty$.
+
+In \cite[\S2, Definitions 1 and 2]{AT}, $f$ is \emph{alpha unpredictable}
+if it is bounded and uniformly continuous and there are strictly increasing
+real sequences $t_n,s_n\to+\infty$ and constants $\epsilon_0,\delta>0$
+such that $f(\,\cdot+t_n)\to f$ uniformly on every bounded interval and
+\begin{equation}\label{sep}
+ |f(t+t_n)-f(t)|>\epsilon_0\quad
+ (s_n\le t\le s_n+\delta,\ \text{every }n).
+\end{equation}
+The same shifts $t_n$ occur in both conditions. The translation hull of
+$f$ is the closure of $\{f(\cdot+r):r\in\R\}$ for uniform convergence
+on compact intervals.
+
+\begin{theorem}\label{main}
+For continuous $f\colon\R\to[0,1]$, the possible sets $K_f$ are exactly
+the nonempty compact connected subsets
+of $[0,1]^2$. Each occurs for an alpha-unpredictable $C^\infty$ function
+$f\colon\R\to[0,1]$ with every derivative bounded and with arbitrarily long
+positive-time plateaux at both $0$ and $1$. The functions can all be
+chosen in one common translation hull, each generating that hull. For
+a set on the diagonal we can choose $f$ even.
+\end{theorem}
+
+\paragraph{Earlier counterexamples.}
+The example attributed to Markov in Nemytskii and Stepanov
+\cite[Ch.~V, \S9, pp.~435--440]{NS} is even, takes values $\pm1$ at
+the integers, and is linearly interpolated between them. Its positive
+integer shifts give exact agreement on intervals expanding to
+$\R$ (p.~436). Equations (14)--(14$'$) and the calculation on pp.~437--440
+show that the common value $A_f(T)=S_f(T)$ has two distinct subsequential
+limits. For any positive integer return shift $q$, there must be arbitrarily
+large integers $k$ at which $f(k+q)\ne f(k)$. Otherwise interpolation
+would give a periodic positive tail, forcing convergence of the forward
+average. At such $k$ the difference is $2$, and the $2$-Lipschitz bound
+implies a difference of at least $3/2$ on $[k-1/8,k+1/8]$. Choosing
+increasing $k$ for increasing return shifts gives \eqref{sep}.
+Mapping $f$ to $(1+f)/2$ gives range $[0,1]$.
+
+Levitan \cite[Ch.~I, \S2, item~2, pp.~179--181]{L} constructs an even
+binary step function by periodically copying growing central intervals,
+alternating the values assigned on their still-unfilled parts. To obtain
+unit cells, choose $\epsilon_n>0$ with $\sum_n\epsilon_n<1/3$. Starting
+with $R_0=0$, period $q_0=1$ and no assigned cells, choose each integer radius
+$R_n$ larger than its predecessor and a multiple of $q_{n-1}$. The
+previously filled fraction in $[-R_n,R_n)$ is then exactly its periodic
+density. Fill the gaps with ones at odd stages and zeros at even stages.
+Copy the interval with period $q_n$, a multiple of $q_{n-1}$ so large
+that $2R_n/q_n<\epsilon_n$. The copies respect all earlier assignments
+and increase the density by at most $\epsilon_n$. Thus the old fraction
+is always below $1/3$. The symmetric averages exceed $2/3$ at the
+radii $R_{2j+1}$ and are below $1/3$ at $R_{2j+2}$, as in
+\cite[(2)--(3)]{L}. Reflection
+symmetry holds off the cell boundaries.
+
+Use a nonnegative even smooth convolution kernel of mass one supported
+in $[-1/4,1/4]$ in place of Levitan's moving average. Each shift $q_n$
+still gives exact agreement on $[-R_n+1/4,R_n-1/4]$. For each such shift
+there are arbitrarily late disagreeing unit cells, since eventual agreement
+would give a periodic tail and a mean. On the middle half of each such
+cell the smoothed values differ by one. Smoothing changes the integrals
+over intervals of length $T$ by at most $1/2$, by translation of endpoints.
+Evenness gives divergence of both means. The same argument applies to
+Keller's even binary Toeplitz sequence with divergent density
+\cite[Theorem~1(i), (iii)(a), Remark~1]{K}. Its values indicate integers
+outside a union of sets of multiples, so reflection preserves them.
+On unit cells centred at the integers the integral up to an integer
+differs from the positive prefix sum by at most one. Increasing common
+multiples of the coordinate periods on successive central words give
+the required shifts.
+
+\section{Proof of Theorem~\ref{main}}
+The closure of the image of $[m,\infty)$ under $T\mapsto(A_f(T),B_f(T))$
+is nonempty, compact and connected for every positive integer $m$, by
+continuity and boundedness. Their nested intersection is $K_f$, hence
+has these properties. Indeed, a separation of the intersection by two
+disjoint open sets would cover a whole late tail closure by compactness,
+although that connected set meets both open sets.
+
+\paragraph{Symbolic background.}
+Sigmund \cite[\S3, p.~225]{Sig} describes arbitrary compact connected
+sets of empirical limit measures for hyperbolic attractors.
+Akhmet and Fen \cite[\S3, (3.3) and Lemma~3.1]{AF} use binary blocks
+to obtain returns and separation. Full oscillation of digit frequencies is
+classical \cite[Theorem~1.1, due to Olsen]{S}. More generally, Huang, Tian
+and Wang \cite[Definition~1.1, Theorem~A(2) and \S1.3.1, Corollary~B]{HTW} prescribe
+the limit set of empirical measures of a transitive point in a full shift.
+On the alphabet $\{0,1\}^2$, take the product Bernoulli laws with independent
+bit probabilities $(p,q)$ ranging over a nonempty compact connected set
+$K\subset[0,1]^2$. The laws vary continuously, as is seen on cylinders.
+Their theorem gives a transitive orbit whose empirical measures have
+exactly these laws as limit points. Integrating the two coordinate bits
+against the empirical measures gives the two frequencies. By continuity
+and compactness of the space of probability measures on this shift,
+the frequencies have joint limit set $K$. We give a direct construction with explicit
+prefix estimates, then place the two coordinates on opposite halves
+of the real line.
+
+\paragraph{Choosing successive targets.}
+Use the maximum norm. Choose $z_n\in K$ with limit set $K$ and
+$\|z_{n+1}-z_n\|\to0$ (compare \cite[Lemma~3.9]{HTW}). For each
+$m\ge1$, visit a finite $1/m$-net in $K$ by a finite chain in $K$ with
+steps less than $1/m$, starting and ending at a fixed base point.
+Such chains exist because the classes of points joined by such chains
+are relatively open, so there is only one class. Concatenate the tours,
+including the base point in each. The nets approximate every point of $K$
+along a subsequence, and closedness excludes all other limits. This works
+even when $K$ is a singleton or is not path connected.
+
+\paragraph{Two sequences.}
+Start two empty binary words with common length $N_0=0$. At stage
+$n\ge1$, append to each the same list of all $2^n$ words of length $n$.
+The common length is now $L_n=N_{n-1}+n2^n$. Let $m_n=n^2(L_n+1)$.
+For each word, with $p$ the corresponding coordinate of $z_n$, append
+\[
+ \lfloor jp\rfloor-\lfloor(j-1)p\rfloor,\qquad 1\le j\le m_n .
+\]
+These digits are zero or one, including at $p=0,1$. Their first $r$ terms
+sum to $\lfloor rp\rfloor$. Set $N_n=L_n+m_n$. Denote the infinite words
+by $(x_k)_{k\ge0}$ and $(y_k)_{k\ge0}$. Every finite word occurs arbitrarily
+late in each, as a prefix of a listed word at all sufficiently large stages.
+
+\paragraph{All prefix lengths.}
+Put $D_N=N^{-1}\sum_{k=0}^{N-1}(x_k,y_k)$ for $N\ge1$. Since the first
+$L_n$ terms contribute discrepancy at most $L_n$ in each coordinate and
+the last block contributes less than one,
+\begin{equation}\label{end}
+ \|D_{N_n}-z_n\|\le (L_n+1)/N_n\le n^{-2}.
+\end{equation}
+For $n\ge2$ and $N_{n-1}\le N\le L_n$, adding the list changes the
+average by at most
+\[
+ \|D_N-D_{N_{n-1}}\|\le\frac{n2^n}{N_{n-1}}
+ \le\frac{2n}{(n-1)^3}\longrightarrow0 ,
+\]
+since $N_{n-1}\ge(n-1)^2 L_{n-1}\ge(n-1)^3 2^{n-1}$. Thus throughout
+the list the distance to $z_n$ tends uniformly to zero, by \eqref{end}
+at stage $n-1$ and the vanishing steps between targets. For
+$N=L_n+r$ with $0\le r\le m_n$, the two floor errors give
+\[
+ \|D_N-z_n\|\le\frac{L_n}{N}\|D_{L_n}-z_n\|+\frac1N .
+\]
+Consequently every limit belongs to $K$, even if a line segment between
+two successive targets leaves $K$. Equation~\eqref{end} realizes every
+point of $K$ along stage endpoints.
+
+\paragraph{Smoothing.}
+Akhmet, Fen and Alejaily \cite[\S2, (2.3)]{AFA} use a one-sided
+exponential convolution. We use a compactly supported even kernel for
+exact agreement on windows. Put $x_{-k-1}=y_k$ for $k\ge0$ and set
+$v(t)=x_k$ on $[k,k+1)$ for $k\in\mathbb Z$. Choose a nonnegative even $C^\infty$ kernel $\rho$
+of integral one, positive near zero and supported in $[-1/4,1/4]$. One choice is the normalization
+of $\exp(-1/(1-16t^2))$ on $|t|<1/4$, extended by zero. Set
+\[
+ f(t)=\int_{\R}\rho(u)v(t-u)\,du.
+\]
+Then $0\le f\le1$, and for diagonal $K$ we have $x_k=y_k$ for $k\ge0$,
+so $v$ is even off the integers and $f$ is even.
+Writing the kernel as $\rho(t-y)$ permits differentiation under the
+integral to every order, since on compact $t$-intervals each derivative
+is bounded with common compact support in $y$. Thus
+$\|f^{(j)}\|_\infty\le\|\rho^{(j)}\|_1$ for $j\ge0$, and in particular
+$f$ is uniformly continuous.
+
+\paragraph{Returns and separation.}
+For $n\ge1$, take a copy of $x_{-n-1}\dots x_{n+1}$ far enough to the
+right that its displacement $t_n$ is a positive integer larger than all
+previous choices. Thus $x_{k+t_n}=x_k$ for $-n-1\le k\le n+1$. For $|t|\le n$ and $|u|\le1/4$, the cell containing
+$t-u$ belongs to this word. Thus $f(t+t_n)=f(t)$ for $|t|\le n$,
+giving uniform return on every bounded interval.
+
+Now take an occurrence of $0^{t_n}1$ starting at a positive index $j_n$,
+again choosing the indices strictly increasing. At every point of
+$[j_n+3/8,j_n+5/8]$ the kernel samples only the first zero cell.
+After translation by $t_n$ it samples only the one cell. The difference is
+exactly one, so \eqref{sep} holds with $s_n=j_n+1/2$, $\delta=1/8$ and
+$\epsilon_0=1/2$, even on $[s_n-\delta,s_n+\delta]$. Likewise a run of
+$h$ equal digits gives a constant interval of length $h-1/2$ after
+smoothing. Both types of runs occur for every positive integer $h$.
+
+\paragraph{Passage to real times.}
+Translating either interval of length $T$ by $-u$ changes the integral
+of $v$ by at most $2|u|$, by the length of the symmetric difference.
+Integrating against $\rho$ changes either total by at most $1/2$.
+Fubini applies by boundedness on a finite rectangle. For $N=\lfloor
+T\rfloor\ge1$ the totals for $v$ at $N$ form the vector $ND_N$.
+On each remaining piece the integrand differs from the corresponding
+coordinate of $D_N$ by at most one. Hence
+\[
+ \|(A_f(T),B_f(T))-D_N\|\le (1/2+T-N)/T .
+\]
+This proves $K_f=K$ by taking integer times for the reverse inclusion.
+
+\paragraph{Common hull.}
+Fix the same kernel for every $K$. Any central word of any example
+occurs arbitrarily late in every other example. As in the return argument,
+suitable translates therefore agree exactly on successively larger
+windows. Each function belongs to every other hull. Since the hulls
+are closed and translation invariant, they coincide.\hfill$\square$
+
+\section{Consequences for ordinary means}
+\begin{corollary}\label{proj}
+For the examples of Theorem~\ref{main}, the possible joint limit sets of
+$(A_f,S_f)$ are exactly the nonempty compact connected subsets of
+\[
+ P=\{(u,w):0\le u\le1,\quad u/2\le w\le (u+1)/2\}.
+\]
+Either average can converge while the other diverges. For every
+$0\le a\le b\le1$ an even example has $A_f=S_f$ with limit set $[a,b]$.
+\end{corollary}
+\begin{proof}
+The map $(u,v)\mapsto(u,(u+v)/2)$ is a homeomorphism from the square
+onto $P$ with inverse $(u,w)\mapsto(u,2w-u)$. Apply it to $K_f$.
+Taking $K_f=\{(u,1-u):0\le u\le1\}$ gives $S_f\to1/2$ while $A_f$
+has all of $[0,1]$ as limits. Taking $K_f=\{0\}\times[0,1]$ gives
+$A_f\to0$ while $S_f$ has limit set $[0,1/2]$. Here a singleton limit
+set implies convergence by boundedness. Finally take
+$K_f=\{(u,u):a\le u\le b\}$ with the even choice in Theorem~\ref{main}.
+\end{proof}
+
+In particular, $a=0$ and $b=1$ answer the question in the negative
+under both conventions. An affine change $f\mapsto c+(d-c)f$ with
+$c<d$ gives the common interval $[c,d]$ from this example, since averages
+transform affinely and separation scales by $d-c$. Taking $c>0$ gives a
+strictly positive example.
+
+In the first sentence of Remark~1, Akhmet and Tilessov say that the slope
+$c$ in their equation~(8), paired with a bounded remainder,
+\textquotedblleft exists if and only if it equals to the average of
+$f(t)$\textquotedblright{} \cite[p.~7]{AT}. For either ordinary mean,
+boundedness implies the asserted value of the mean. The reverse implication
+fails because convergence allows a sublinear error to grow without bound.
+
+\begin{corollary}\label{rem}
+Let $f\colon\R\to\R$ be continuous and $t_0,c\in\R$. If
+$\int_{t_0}^t f(u)\,du=ct+g(t)$ for every $t\in\R$ with $g$ bounded, then both
+means equal $c$. For every $c\in[0,1]$ the converse fails even for smooth
+even alpha-unpredictable functions taking values in $[0,1]$.
+\end{corollary}
+\begin{proof}
+Subtract at $T$ and $0$, or at $T$ and $-T$, and divide by $T$ or $2T$,
+respectively. The bounded differences of $g$ contribute terms tending to
+zero. To see why the converse fails, use the even example for $a=b=c$ in Corollary~\ref{proj}. Choose
+$d\in\{0,1\}$ with $|d-c|\ge1/2$. On a plateau of value $d$ and length
+$H$, the remainder changes by $(d-c)H$. As $H$ is unbounded, no choice
+of $t_0$ gives a bounded remainder.
+\end{proof}
+
+In these examples $\int_0^T(f-c)=o(T)$ by the one-sided mean, but
+$\sup_{T>0}|\int_0^T(f-c)|=\infty$. This distinction leaves the
+boundedness hypothesis in \cite[Theorem~1 and Corollary~1]{AT} intact.
+
+
+In applying \cite[Theorem~1]{AT} to (8), the centered integrand is
+$f(t)-c$. Subtracting a constant leaves all translation differences
+unchanged, and $\int_{t_0}^t(f(u)-c)\,du=g(t)+ct_0$.
+
+\section{Bounded primitives and differentiation}
+The open problem after (3) in \cite[\S2, p.~3]{AT} suggests looking
+for a bounded integral of the specific function $\Theta$ below. Its
+nonnegative recurrent input prevents boundedness.
+
+\begin{corollary}\label{theta}
+Let $(\psi_i)_{i\in\mathbb Z}$ be a nonzero sequence in $[0,1]$ with
+$\psi_{i+\zeta_n}\to\psi_i$ for each $i$ along integers $\zeta_n\to+\infty$.
+Put $\Omega(t)=\psi_i$ for $i\le t<i+1$. Then for
+\[
+ \Theta(t)=\int_{-\infty}^t e^{-2(t-u)}\Omega(u)\,du
+ \qquad\text{we have}\qquad \int_0^T\Theta(t)\,dt\longrightarrow+\infty .
+\]
+\end{corollary}
+\begin{proof}
+Choose $i$ with $\psi_i>0$. By recurrence at $i$, infinitely many positive
+indices $k$ have $\psi_k\ge\psi_i/2$. On each $[k+1/2,k+1]$,
+integrating just from $k$ to $t$ gives
+$\Theta(t)\ge\psi_i(1-e^{-1})/4$. Since $\Theta\ge0$, these disjoint
+intervals force $\int_0^T\Theta(t)\,dt\to+\infty$.
+\end{proof}
+
+The logistic sequence in \cite[\S2]{AT} satisfies these hypotheses by
+its stated recurrence and separation, which excludes the zero sequence.
+
+Differentiation gives smooth examples with bounded integrals and addresses
+the question about derivatives in \cite[\S4]{AT} for this family.
+
+\begin{corollary}\label{der}
+For every function constructed in Theorem~\ref{main} and every integer
+$r\ge1$, $f^{(r)}$ is alpha unpredictable, with the same return shifts
+as $f$ and a bounded primitive $f^{(r-1)}$.
+\end{corollary}
+\begin{proof}
+Boundedness of consecutive derivatives gives uniform continuity.
+Differentiate the exact returns on $(-n,n)$. Choose increasing positive
+indices $k_n$ where the word $0^{t_n+1}1$ begins. At the boundary
+$k_n+1$ two zero cells meet, whereas at $k_n+1+t_n$ a zero meets a one.
+For $|x|<1/4$,
+\[
+ f(k_n+1+x)=0,\qquad
+ f(k_n+1+t_n+x)=\int_{-1/4}^x\rho(u)\,du .
+\]
+After $r$ differentiations the difference is $\rho^{(r-1)}(x)$.
+This function cannot vanish throughout $(-1/4,1/4)$, since then it
+would vanish everywhere by smoothness and support, forcing $\rho=0$
+by successive integration from the left. On some fixed closed subinterval
+of positive length its absolute value has positive minimum. Use the
+translated midpoints at $k_n+1$ as $s_n$, the half-length as $\delta$
+and half that minimum as $\epsilon_0$ in \eqref{sep}. The primitive is
+bounded by the derivative estimates of \S2.
+\end{proof}
+
+\clearpage
+\section{An obstruction to Fourier coefficients}
+For a bounded continuous real function $h$, write
+\[
+ C_\lambda(h,T)=\frac{1}{2T}\int_{-T}^T h(t)e^{-2\pi i\lambda t}\,dt .
+\]
+At frequency zero the example with $A_f=S_f$ and limit set $[0,1]$
+already lacks a limiting coefficient. The Fourier question suggested in
+\cite[\S4]{AT} thus encounters an obstruction even before reconstruction.
+
+\begin{corollary}\label{fourier}
+For each real $\lambda\ne0$ there is a smooth even alpha-unpredictable
+$h\colon\R\to[-1,1]$ with a bounded primitive for which the limit set of
+$C_\lambda(h,T)$ is $[0,1/2]$.
+\end{corollary}
+\begin{proof}
+Take the even $f$ just described. For every nonzero integer $m$ and every
+finite interval $I$,
+\[
+ \left|\int_I f(t)e^{-2\pi i m t}\,dt\right|\le2.
+\]
+Indeed, for $v$ every full unit cell contributes zero, leaving at most two
+partial cells. The same bound applies to $v(t-u)$ by translation, which
+adds a factor of modulus one. Integrate against $\rho(u)$.
+
+Set $h_1(t)=f(t)\cos(2\pi t)$. Taking real parts at $m=1$ gives a
+bounded primitive. The integer returns persist and the absolute difference
+on the separation windows of \S2 is at least $1/\sqrt{2}$, since those
+windows are centered at half-integers with radius $1/8$. The product is
+bounded and uniformly continuous. Moreover,
+\[
+ C_1(h_1,T)=\tfrac12 S_f(T)+\tfrac12 C_2(f,T).
+\]
+The last term tends to zero by the integral bound. Finally take
+$h(t)=h_1(|\lambda|t)$. Rescaling divides the return times, separation
+times and window lengths by $|\lambda|$, and divides a rescaled primitive
+by the same factor. Substitution gives $C_1(h_1,|\lambda|T)$ for positive
+$\lambda$ and its conjugate for negative $\lambda$, with the same real
+limit set.
+\end{proof}
+
+\paragraph{Formal scope.}
+In the \href{https://github.com/the-omega-institute/trureturing/blob/3e07da9880dbcc78c87ef5633301ce58db9f8b7e/D5/S1/Dynamics/Recurrence/AlphaUnpredictableAverageRefutation.lean#L705}{Lean source},
+\texttt{result} negates the disjunction of universal existence of the
+one-sided mean and universal existence of the symmetric mean. Its proof
+uses the same smooth even witness in both branches, alternating dominant
+blocks of ones and zeros. The joint limit sets, common hull, and results
+on primitives, derivatives and Fourier coefficients have written proofs above.
+
+\clearpage
+\begin{thebibliography}{9}
+\bibitem{AT} M. Akhmet and N. Tilessov,
+\emph{Integral of an Alpha Unpredictable Function},
+Mathematics \textbf{14} (2026), no.~18, 3391.
+\href{https://doi.org/10.3390/math14183391}{doi:10.3390/math14183391}.
+\bibitem{NS} V. V. Nemytskii and V. V. Stepanov,
+\emph{Qualitative Theory of Differential Equations} (Russian), OGIZ,
+Moscow--Leningrad, 1947, Ch.~V, \S9, pp.~435--440.
+\href{https://djvu.online/file/THHxCV9QO6zmG}{Digital copy}.
+\bibitem{L} B. M. Levitan,
+\emph{Some questions of the theory of almost periodic functions. II} (Russian),
+Uspekhi Mat. Nauk \textbf{2} (1947), no.~6(22), 174--214.
+\href{https://m.mathnet.ru/php/getFT.phtml?jrnid=rm\&option_lang=rus\&paperid=6997\&what=fullt}{Math-Net.Ru: umn6997}.
+\bibitem{K} G. Keller,
+\emph{Irregular $\mathcal B$-free Toeplitz sequences via Besicovitch's construction of sets of multiples without density},
+\href{https://arxiv.org/abs/2101.00655v1}{arXiv:2101.00655v1} (2021).
+\bibitem{Sig} K. Sigmund,
+\emph{Time averages for unpredictable orbits of deterministic systems},
+Ann. Oper. Res. \textbf{37} (1992), 217--228.
+\href{https://doi.org/10.1007/BF02071057}{doi:10.1007/BF02071057}.
+\href{https://homepage.univie.ac.at/karl.sigmund/annOR.pdf}{Author's copy}.
+\bibitem{AF} M. Akhmet and M. O. Fen,
+\emph{Poincaré chaos and unpredictable functions},
+Commun. Nonlinear Sci. Numer. Simul. \textbf{48} (2017), 85--94.
+\href{https://doi.org/10.1016/j.cnsns.2016.12.015}{doi:10.1016/j.cnsns.2016.12.015}.
+Numbering as in \href{https://arxiv.org/abs/1608.07301v1}{arXiv:1608.07301v1}.
+\bibitem{AFA} M. Akhmet, M. O. Fen and E. M. Alejaily,
+\emph{A randomly determined unpredictable function},
+\href{https://arxiv.org/abs/1910.12758v2}{arXiv:1910.12758v2} (2020).
+\bibitem{S} A. Stylianou,
+\emph{A typical number is extremely non-normal},
+Unif. Distrib. Theory \textbf{17} (2022), no.~1, 77--88.
+\href{https://doi.org/10.2478/udt-2022-0001}{doi:10.2478/udt-2022-0001}.
+Numbering as in \href{https://arxiv.org/abs/2006.02202v2}{arXiv:2006.02202v2}.
+\bibitem{HTW} Y. Huang, X. Tian and X. Wang,
+\emph{Transitively-saturated property, Banach recurrence and Lyapunov regularity},
+Nonlinearity \textbf{32} (2019), 2721--2757.
+\href{https://doi.org/10.1088/1361-6544/ab090c}{doi:10.1088/1361-6544/ab090c}.
+Numbering as in \href{https://arxiv.org/abs/1610.02166v2}{arXiv:1610.02166v2}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons
+Attribution 4.0 International (CC BY 4.0)}.
+\end{document}
