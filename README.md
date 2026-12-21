@@ -5,13 +5,15 @@
 The 1947 constructions of Markov and Levitan, and Keller's 2021 Toeplitz example, answer Akhmet and Tilessov's open question (Mathematics 14, 3391, §3, Remark 1, p. 7) negatively for both forward and symmetric averages. We show how the same shifts give local returns and later separation. By smoothing binary sequences with prescribed frequencies, we construct smooth alpha-unpredictable functions with values in [0,1] that realize every nonempty compact connected subset of the unit square as the joint limit set of the forward and backward averages. All these examples have the same closure under translation. Even when both averages converge to the same number, the primitive can have unbounded deviation from its linear term.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25464464](https://doi.org/10.5281/zenodo.25464464)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25464463](https://doi.org/10.5281/zenodo.25464463)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [akhmet-tilessov-alpha-unpredictable-average](https://mathesis-omega-research.apps.chrono-ai.fun/papers/akhmet-tilessov-alpha-unpredictable-average?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Joint Cesàro limit sets extend the examples of Markov and Levitan answering Akhmet and Tilessov's averaging question. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/akhmet-tilessov-alpha-unpredictable-average?version=1
+Haobo Ma, Wenlin Zhang (2026). Joint Cesàro limit sets extend the examples of Markov and Levitan answering Akhmet and Tilessov's averaging question. Mathesis, version 1. https://doi.org/10.5281/zenodo.25464464
 
 ## Statement progress
 
